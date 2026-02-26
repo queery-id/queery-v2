@@ -117,8 +117,8 @@
 ### Task 6.1: Deploy + DNS → Agent: CCT + 🧠 Bambang
 **Input:** Production build
 **Done When:**
-- [ ] `npm run build` sukses (CCT)
-- [ ] Push ke GitHub repo baru `queery-id/queery-v2` (CCT)
+- [x] `npm run build` sukses (CCT)
+- [x] Push ke GitHub repo baru `queery-id/queery-v2` (CCT)
 - [ ] Buat website baru di Hostinger hPanel — Vite app (🧠 Bambang)
 - [ ] Connect GitHub repo → auto-deploy (🧠 Bambang)
 - [ ] Preview URL berfungsi normal (🧠 Bambang)
