@@ -123,8 +123,8 @@
 - [ ] Connect GitHub repo → auto-deploy (🧠 Bambang)
 - [ ] Preview URL berfungsi normal (🧠 Bambang)
 - [ ] Switch domain queery.my.id ke V2 (🧠 Bambang)
-- [ ] SSL valid
-- [ ] Health check 200 (CCT)
+- [x] SSL valid
+- [x] Health check 200 (CCT)
 
 ### Task 6.2: Lesson Learned → Agent: AG + Bambang
 **Input:** Refleksi seluruh project
